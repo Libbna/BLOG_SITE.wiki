@@ -9,3 +9,12 @@ Ref: https://www.vic.gov.au/make-content-accessible
 A - lowest
 AA - mid-range
 AAA - highest
+
+# **WHAT IS WAVE TOOL?**
+* WAVE is a web accessibility evaluation tool developed by WebAIM.org.
+* It provides visual feedback about the accessibility of your web content by injecting icons and indicators into your page.
+* No automated tool can tell you if your page is accessible, but WAVE facilitates human evaluation and educates about accessibility issues.
+* It's a chrome extension. 
+* To run a WAVE report, simply click on the WAVE icon to the right of your browser address bar, or select "WAVE this page" from the context menu.
+
+![](https://lh3.googleusercontent.com/nKyRhMQB5ReOvOvK4CQ6TkjukDeA-h5mnF7YQRoLpRRcn_IdvOWNmQbvfQYAToZgwO2baxzJgg=w640-h400-e365-rj-sc0x00ffffff)
