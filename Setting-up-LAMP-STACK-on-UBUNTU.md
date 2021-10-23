@@ -1,0 +1,1 @@
+__**STEPS FOR INSTALLING LINUX, APACHE, MYSQL, and PHP on ubuntu**__
