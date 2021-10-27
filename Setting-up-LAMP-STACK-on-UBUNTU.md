@@ -29,6 +29,7 @@ _To check if the apache is successfully installed or2 not, run **http://localhos
    * sudo mysql
    * Now enter the following query to enable password authentication in MySQL 
         `ALTER USER 'root'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'MyStrongPassword1234$';`
+
          _-> you can write your own password within single quotes ''._
    * Exit from the MySQL console by typing exit.
 
