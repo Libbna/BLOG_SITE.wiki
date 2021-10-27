@@ -16,7 +16,7 @@ _To check if the apache is successfully installed or2 not, run **http://localhos
 1. sudo apt install php libapache2-mod-php php-mysql
 2. php -v ---> to check whether the php is installed or not. 
 
-##Install phpMyAdmin
+## Install phpMyAdmin
 1. sudo apt update
 2. sudo apt install phpmyadmin php-mbstring php-zip php-gd php-json php-curl
    * php-mbstring: A module for managing non-ASCII strings with different encodings
