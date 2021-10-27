@@ -25,5 +25,19 @@ _To check if the apache is successfully installed or2 not, run **http://localhos
    * php-json: Provides support for JSON serialization
    * php-curl: Allows PHP to communicate with other servers
 
+### To use MySQL we need to enable password login in MySQL. enter the following command to launch the MySQL console:
+   * sudo mysql
+   * Now enter the following query to enable password authentication in MySQL 
+        `ALTER USER 'root'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'MyStrongPassword1234$';`
+         _-> you can write your own password within single quotes ''._
+   * Exit from the MySQL console by typing exit.
+
+   * Now you can log in using your MySQL password by entering the following command to the MySQL console
+         `sudo mysql -u root -p`
+
+
+
+
+
 Ref: https://www.codewithharry.com/blogpost/install-phpmyadmin-ubuntu
 https://www.youtube.com/watch?v=NboJeJTRzic&ab_channel=CodeWithHarry
