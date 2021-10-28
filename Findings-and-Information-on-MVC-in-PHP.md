@@ -13,3 +13,8 @@ MVC is a software architectural pattern for implementing user interfaces on comp
 **Controller**: Contain Business logic and provide a link between model and view.
 
 REF: https://www.javatpoint.com/php-mvc-architecture
+
+
+# IMPLEMENTING MVC TO THE PROJECT - BLOG_SITE
+
+1. Created a folder structure - Model, View, and Controller. 
