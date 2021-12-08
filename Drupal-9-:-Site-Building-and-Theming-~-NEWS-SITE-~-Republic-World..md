@@ -1,4 +1,4 @@
-`REF. SITE: https://www.republicworld.com/`
+REF. SITE: [www.republicworld.com/](https://www.republicworld.com/)
 
 ## MOTIVE
 - Creating exact news-site on drupal, and adding/improving features of it. 
